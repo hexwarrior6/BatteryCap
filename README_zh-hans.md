@@ -13,8 +13,8 @@
 从源码编译（需要先 `xcode-select --install`）：
 
 ```sh
-git clone https://github.com/hexwarrior6/BatteryCap.git
-cd BatteryCap && ./build.sh --install
+git clone https://github.com/hexwarrior6/batterycap.git
+cd batterycap && ./build.sh --install
 ```
 
 1. 点菜单栏图标，选“安装 Helper…”，输入一次管理员密码。

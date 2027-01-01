@@ -13,8 +13,8 @@
 Build it from source (needs `xcode-select --install`):
 
 ```sh
-git clone https://github.com/hexwarrior6/BatteryCap.git
-cd BatteryCap && ./build.sh --install
+git clone https://github.com/hexwarrior6/batterycap.git
+cd batterycap && ./build.sh --install
 ```
 
 1. Click the menu bar icon, choose **Install Helper…** and enter your administrator password once.
