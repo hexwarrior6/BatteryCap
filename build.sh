@@ -24,7 +24,7 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BIN_DIR/BatteryCap" "$APP/Contents/MacOS/BatteryCap"
 cp "$BIN_DIR/batterycapd" "$APP/Contents/MacOS/batterycapd"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
-cp "Resources/com.hexwarrior6.batterycap.helper.plist" "$APP/Contents/Resources/"
+cp "Resources/com.hexwarrior6.batterycap.helper.plist" Resources/AppIcon.icns "$APP/Contents/Resources/"
 
 codesign --force --sign - "$APP/Contents/MacOS/batterycapd" >/dev/null
 codesign --force --sign - "$APP" >/dev/null
